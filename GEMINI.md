@@ -15,6 +15,7 @@ The point is to get a working, demo-able agent up and running as fast as possibl
   - Copy the `.env` file into the agent directory. Use this file to set project/location. 
 - Don't test or check anything.
 - Commit and push the code to the GitHub Repository before deploying.
+- Use uv for package management
 
 - Deploy the agent to Agent Runtime (formerly called Vertex AI Agent Engine)
 
