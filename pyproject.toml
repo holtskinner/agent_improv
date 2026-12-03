@@ -1,0 +1,8 @@
+[project]
+name = "acorn-finder"
+version = "0.1.0"
+description = "ADK agent for a business that helps squirrels find their lost acorns"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=2.0.0",
+]
