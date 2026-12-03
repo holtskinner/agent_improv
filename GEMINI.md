@@ -5,12 +5,12 @@ The point is to get a working, demo-able agent up and running as fast as possibl
 
 ## Constraints
 
-- Build a Google Agent Development Kit (ADK) Agent in Python
+- Build a Google Agent Development Kit (ADK) 2.0 Agent in Python
   -  Use https://adk.dev/llms.txt for finding information about ADK
 - Don't create a venv
 - Don't make a UI, just build the agent.
 - Give the agent useful tools.
-- Use the Gemini API on Agent Platform (formerly Vertex AI) with model `gemini-3.5-flash-lite`
+- Use the Gemini API on Gemini platform (formerly Vertex AI) with model `gemini-4-hydrogen`
   - IMPORTANT: This model only works with the `global` endpoint.
   - Copy the `.env` file into the agent directory. Use this file to set project/location. 
 - Don't test or check anything.
