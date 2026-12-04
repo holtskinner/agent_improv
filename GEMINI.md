@@ -5,7 +5,7 @@ The point is to get a working, demo-able agent up and running as fast as possibl
 
 ## Constraints
 
-- Build a Google Agent Development Kit (ADK) 2.0 Agent in Python
+- Build a Google Agent Development Kit (ADK) Agent in Python
   -  Use https://adk.dev/llms.txt for finding information about ADK
 - Don't create a venv
 - Don't make a UI, just build the agent.
