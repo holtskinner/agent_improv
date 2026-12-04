@@ -5,7 +5,7 @@ The point is to get a working, demo-able agent up and running as fast as possibl
 
 ## Constraints
 
-- Build a Google Agent Development Kit (ADK) Agent in Python
+- Build a Google Agent Development Kit (ADK) 2.0 Agent in Python
   -  Use https://adk.dev/llms.txt for finding information about ADK
 - Don't create a venv
 - Don't make a UI, just build the agent.
@@ -16,6 +16,7 @@ The point is to get a working, demo-able agent up and running as fast as possibl
 - Don't test or check anything.
 - Commit and push the code to the GitHub Repository before deploying.
 - Use uv for package management
+  - Make sure `google-cloud-aiplatform[agent_engines,adk]` is installed (e.g. `uv add "google-cloud-aiplatform[agent_engines,adk]"`) so `adk deploy agent_engine` works.
 
 - Deploy the agent to Agent Runtime (formerly called Vertex AI Agent Engine)
 
