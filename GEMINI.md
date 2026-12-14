@@ -10,7 +10,7 @@ The point is to get a working, demo-able agent up and running as fast as possibl
 - Don't create a venv
 - Don't make a UI, just build the agent.
 - Give the agent useful tools.
-- Use the Gemini API on Gemini platform (formerly Vertex AI) with model `gemini-4-hydrogen`
+- Use the Gemini API on Gemini platform (formerly Vertex AI) with model `gemini-4-hydrogen` on `LOW` thinking.
   - IMPORTANT: This model only works with the `global` endpoint.
   - Copy the `.env` file into the agent directory. Use this file to set project/location. 
 - Don't test or check anything.
